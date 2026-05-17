@@ -1,0 +1,32 @@
+
+Libraries used:
+- pandas
+- numpy
+- scikit-learn
+- tensorflow / keras
+- matplotlib
+- seaborn
+
+---
+
+## 🚀 How to Run
+
+1. Clone repository
+2. Install dependencies
+3. Open notebook.ipynb
+4. Run all cells sequentially
+
+---
+
+## 📁 Outputs
+
+- model_evaluation.csv → model performance results
+- sample_predictions.csv → predictions vs actual labels
+
+---
+
+## 🎯 Conclusion
+
+This project demonstrates the transition from traditional NLP techniques to deep learning-based sequence models. While TF-IDF with Logistic Regression is efficient, LSTM provides better contextual understanding of text data.
+
+---
